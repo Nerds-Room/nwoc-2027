@@ -20,9 +20,9 @@ Real problem statements · Production pull requests · Verifiable badges · Dire
 | :--- | :--- | :--- |
 | **Registration Opens** | **Jan 1, 2027** | Sign up on Luma + complete the backup onboarding form |
 | **Projects & Issues Reveal** | **Jan 15, 2027** | Flagship repos + Partner Problem Statements go live |
-| **Contribution Sprint (15 Days)** | **Jan 16 – Jan 30, 2027** | Claim issues, ship PRs, climb the live leaderboard |
+| **Contribution Sprint (15 Days)** | **Jan 16 - Jan 30, 2027** | Claim issues, ship PRs, climb the live leaderboard |
 | **Final PR Merge Freeze** | **Jan 31, 2027** | Maintainers finalize merges; no new sprint PRs |
-| **Demo Day, Badges & Results** | **Feb 1 – Feb 10, 2027** | Final standings, certs, badges & partner interviews |
+| **Demo Day, Badges & Results** | **Feb 1 - Feb 10, 2027** | Final standings, certs, badges & partner interviews |
 
 ---
 
@@ -63,7 +63,7 @@ Once your first PR merges, our automated workflow updates your badge JSON every 
 | :--- | :--- |
 | **First PR** | First merged `nwoc:*` PR |
 | **Code Sprinter** | 3+ merged PRs in 15 days |
-| **Streak Keeper** | Merged PRs in **both** Week 1 (Jan 16–22) & Week 2 (Jan 23–30) |
+| **Streak Keeper** | Merged PRs in **both** Week 1 (Jan 16-22) & Week 2 (Jan 23-30) |
 | **Deep Builder** | 1+ merged `nwoc:L3` PR |
 | **Champion / Achiever** | Top 3 / Top 15 on final leaderboard |
 
