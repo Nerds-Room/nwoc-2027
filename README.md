@@ -1,13 +1,22 @@
+<div align="center">
+
 # Nerds Winter of Code (NWoC '27)
 
-> **A high-signal 15-day open-source shipping sprint by [Nerds Room](https://www.nerdsroom.org).**  
-> Real problem statements. Production pull requests. Verifiable badges. Direct internship pipelines.
+**A high-signal 15-day open-source shipping sprint by [Nerds Room](https://www.nerdsroom.org).**  
+Real problem statements · Production pull requests · Verifiable badges · Direct internship pipelines
+
+[![Nerds Room](https://img.shields.io/badge/By-Nerds%20Room-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.nerdsroom.org)
+[![Sprint](https://img.shields.io/badge/Sprint-Jan%2016%20%E2%80%93%20Jan%2030%2C%202027-2563EB?style=for-the-badge)](https://github.com/Nerds-Room/nwoc-2027)
+[![Leaderboard](https://img.shields.io/badge/Live-Leaderboard-16A34A?style=for-the-badge)](./LEADERBOARD.md)
+[![Discussions](https://img.shields.io/badge/Ask-Discussions-7C3AED?style=for-the-badge)](https://github.com/Nerds-Room/nwoc-2027/discussions)
+
+</div>
 
 ---
 
-## Key Dates
+## Key Dates (IST)
 
-| Phase | Date (IST) | What Happens |
+| Phase | Date | What Happens |
 | :--- | :--- | :--- |
 | **Registration Opens** | **Jan 1, 2027** | Sign up on Luma + complete the backup onboarding form |
 | **Projects & Issues Reveal** | **Jan 15, 2027** | Flagship repos + Partner Problem Statements go live |
@@ -17,7 +26,7 @@
 
 ---
 
-## How to Join (Zero Lost Registrations!)
+## How to Join (Zero Lost Registrations)
 
 1. **Register on Luma** *(Event Page & Reminders):* `https://lu.ma/REPLACE-WITH-YOUR-LINK`
 2. **Lock in your GitHub Handle & Backup Profile** *(Master Record):* `https://tally.so/r/REPLACE-WITH-YOUR-LINK`
@@ -33,8 +42,8 @@
 | `nwoc:L1` | **5 pts** | Reproducible bug fix, unit tests, small UI/a11y fix, meaningful docs |
 | `nwoc:L2` | **12 pts** | Feature component, API endpoint, integration, CI workflow, refactor |
 | `nwoc:L3` | **25 pts** | End-to-end feature, architecture module, security fix, partner milestone |
-| `nwoc:bonus` | **3 pts** | Validated bug report / peer help (capped at 15 pts) |
-| `nwoc:spam` | **0 pts (Strike)** | AI-slop PRs, typo/formatting spam, copied PRs (2 strikes = disqualification) |
+| `nwoc:bonus` | **3 pts** | Validated bug report / peer help *(capped at 15 pts)* |
+| `nwoc:spam` | **0 pts (Strike)** | AI-slop PRs, typo/formatting spam, copied PRs *(2 strikes = disqualification)* |
 
 - **Max active assigned issues:** **2** at a time (use `/claim` and `/unclaim` in issue comments).
 - **48-hour inactivity rule:** Unanswered claims without a Draft PR or update auto-release after 48 hours.
@@ -42,7 +51,7 @@
 
 ---
 
-## Collectible Badges (Live GitHub README Embed!)
+## Collectible Badges (Live GitHub README Embed)
 
 Once your first PR merges, our automated workflow updates your badge JSON every 6 hours:
 
@@ -61,10 +70,14 @@ Once your first PR merges, our automated workflow updates your badge JSON every 
 ---
 
 ## Useful Links
-- [Live Leaderboard](./LEADERBOARD.md)
-- [All NWoC '27 Repositories](https://github.com/orgs/Nerds-Room/repositories?q=topic%3Anwoc-2027)
-- [Open `nwoc:L1` Issues](https://github.com/search?q=org%3ANerds-Room+is%3Aissue+is%3Aopen+label%3Anwoc%3AL1&type=issues)
-- [Ask a Question (Discussions)](https://github.com/Nerds-Room/nwoc-2027/discussions)
-- [Code of Conduct](https://github.com/Nerds-Room/.github/blob/main/CODE_OF_CONDUCT.md)
+- **[Live Leaderboard](./LEADERBOARD.md)**
+- **[All NWoC '27 Repositories](https://github.com/orgs/Nerds-Room/repositories?q=topic%3Anwoc-2027)**
+- **[Open `nwoc:L1` Issues](https://github.com/search?q=org%3ANerds-Room+is%3Aissue+is%3Aopen+label%3Anwoc%3AL1&type=issues)**
+- **[Ask a Question (Discussions)](https://github.com/Nerds-Room/nwoc-2027/discussions)**
+- **[Code of Conduct](https://github.com/Nerds-Room/.github/blob/main/CODE_OF_CONDUCT.md)**
 
-*Built by [Nerds Room](https://www.nerdsroom.org) — IIT Delhi · DTU · NIT Jalandhar · Bennett University · Galgotias University · NSUT.*
+---
+
+<div align="center">
+  <sub>Built by <a href="https://www.nerdsroom.org"><b>Nerds Room</b></a> · <a href="https://www.nerdsroom.org">www.nerdsroom.org</a></sub>
+</div>
