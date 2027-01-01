@@ -81,6 +81,7 @@ Once your first PR merges, our automated workflow updates your badge JSON every 
 - **[Project Directory (`PROJECTS.md`)](./PROJECTS.md)**
 - **[Contribution Guide (`CONTRIBUTING.md`)](./CONTRIBUTING.md)**
 - **[Live Leaderboard (`LEADERBOARD.md`)](./LEADERBOARD.md)**
+- **[Activity &amp; Task Tracker (`TRACKER.md`)](./TRACKER.md)** - *Who committed what in simple words*
 - **[All NWoC '27 Repositories](https://github.com/orgs/Nerds-Room/repositories?q=topic%3Anwoc-2027)**
 - **[Open `nwoc:L1` Issues](https://github.com/search?q=org%3ANerds-Room+is%3Aissue+is%3Aopen+label%3Anwoc%3AL1&type=issues)**
 - **[Ask a Question (Discussions)](https://github.com/Nerds-Room/nwoc-2027/discussions)**

@@ -1,0 +1,35 @@
+name: Update Activity & Task Tracker
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/update-tracker.mjs'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-tracker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generate TRACKER.md
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/update-tracker.mjs
+      - name: Commit updated TRACKER.md
+        run: |
+          if [ -n "$(git status --porcelain TRACKER.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add TRACKER.md
+            git commit -m "chore: update activity tracker"
+            git push
+          fi
