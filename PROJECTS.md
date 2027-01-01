@@ -6,12 +6,11 @@ Every Nerds Room open-source tool is **MIT-licensed** and free for anyone - incl
 
 ---
 
-## Official Projects (Revealed Jan 15, 2027)
+## Official Projects
 
 | Project | Stack | Focus / Public Welfare Use | Repository |
 | :--- | :--- | :--- | :--- |
-| *Coming Jan 15* | - | Flagship Nerds Room OSS Tool #1 | `https://github.com/Nerds-Room/...` |
-| *Coming Jan 15* | - | Flagship Nerds Room OSS Tool #2 | `https://github.com/Nerds-Room/...` |
-| *Coming Jan 15* | - | Partner Problem Statement Track | `https://github.com/Nerds-Room/...` |
+| **Your Companion Judge** | Next.js · React · TypeScript · Tailwind | Open-source AI Hackathon Judging Companion (GitHub forensics, demo checks & BYOK AI scoring) | [`Nerds-Room/your-companion-judge`](https://github.com/Nerds-Room/your-companion-judge) |
+| *More Projects Coming Jan 15* | - | Flagship Nerds Room OSS Tools & Partner Problem Statements | `https://github.com/Nerds-Room/...` |
 
 > **Maintainers:** When adding a new project repo under `Nerds-Room`, add topic `nwoc-2027`, run `./scripts/setup-labels.sh Nerds-Room/<repo>`, and copy the PR/claim workflows so the leaderboard tracks it automatically.
