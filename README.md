@@ -1,3 +1,6 @@
+> **Read in:** **English** · [हिन्दी (Hindi)](./README.hi.md) · [मराठी (Marathi)](./README.mr.md)  
+> *Multilingual docs powered by [IndicDocs](https://github.com/Nerds-Room/indic-docs) · Built with ❤️ in India*
+
 <div align="center">
 
 # Nerds Winter of Code 2027 (NWoC '27)

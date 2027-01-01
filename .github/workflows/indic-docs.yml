@@ -1,0 +1,33 @@
+name: IndicDocs README Sync (Manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      languages:
+        description: 'Comma-separated ISO codes (e.g. hi,mr,ta)'
+        required: true
+        default: 'hi,mr'
+
+permissions:
+  contents: write
+
+jobs:
+  translate-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Nerds-Room/indic-docs@main
+        with:
+          input_file: 'README.md'
+          languages: ${{ inputs.languages }}
+          engine: 'indictrans2-hf'
+          api_key: ${{ secrets.HF_TOKEN }}
+      - name: Commit translated READMEs
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add README.*.md
+            git commit -m "docs: sync IndicDocs README translations"
+            git push
+          fi
