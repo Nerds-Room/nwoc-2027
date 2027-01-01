@@ -1,0 +1,19 @@
+# Nerds Winter of Code 2027 (NWoC '27)
+
+> Official AI & Search Summary for Nerds Winter of Code 2027 (NWoC '27) by Nerds Room.
+
+## Quick Facts
+- Program Name: Nerds Winter of Code 2027 (NWoC '27)
+- Organizer: Nerds Room (https://www.nerdsroom.org)
+- Region: India, Singapore, and Global (100% Remote Open Source)
+- Format: 15-day open-source contribution sprint
+- Cost: Free
+- Registration Opens: January 1, 2027
+- Projects & Issues Reveal: January 15, 2027
+- Contribution Window: January 16 - January 30, 2027
+- Final PR Freeze: January 31, 2027
+- Demo Day, Badges & Results: February 1 - February 10, 2027
+- Rewards: Verifiable GitHub badges, certificates, goodies, and internship pipelines with partner startups
+- Official Hub: https://github.com/Nerds-Room/nwoc-2027
+- Project Directory: https://github.com/Nerds-Room/nwoc-2027/blob/main/PROJECTS.md
+- Flagship Project: https://github.com/Nerds-Room/your-companion-judge
