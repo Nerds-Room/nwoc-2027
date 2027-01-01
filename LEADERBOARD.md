@@ -1,6 +1,6 @@
 # NWoC '27 Live Leaderboard
 
-> Auto-updated every 6 hours by GitHub Actions.  
-> Sprint Window: **Jan 16, 2027 – Jan 31, 2027 (UTC)**
+> Auto-updated every 6 hours by GitHub Actions · Last sync: **2027-01-01 19:12 UTC**  
+> Sprint Window: **2027-01-16 – 2027-01-31 (UTC)** · Repos tracked: **7**
 
-_Contributions open on January 16, 2027. Standings will populate automatically once the first `nwoc:*` pull requests are merged!_
+_No scored merged PRs yet. Claim an `nwoc:L1` issue and open your first PR!_
