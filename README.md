@@ -1,0 +1,70 @@
+# Nerds Winter of Code (NWoC '27)
+
+> **A high-signal 15-day open-source shipping sprint by [Nerds Room](https://www.nerdsroom.org).**  
+> Real problem statements. Production pull requests. Verifiable badges. Direct internship pipelines.
+
+---
+
+## Key Dates
+
+| Phase | Date (IST) | What Happens |
+| :--- | :--- | :--- |
+| **Registration Opens** | **Jan 1, 2027** | Sign up on Luma + complete the backup onboarding form |
+| **Projects & Issues Reveal** | **Jan 15, 2027** | Flagship repos + Partner Problem Statements go live |
+| **Contribution Sprint (15 Days)** | **Jan 16 – Jan 30, 2027** | Claim issues, ship PRs, climb the live leaderboard |
+| **Final PR Merge Freeze** | **Jan 31, 2027** | Maintainers finalize merges; no new sprint PRs |
+| **Demo Day, Badges & Results** | **Feb 1 – Feb 10, 2027** | Final standings, certs, badges & partner interviews |
+
+---
+
+## How to Join (Zero Lost Registrations!)
+
+1. **Register on Luma** *(Event Page & Reminders):* `https://lu.ma/REPLACE-WITH-YOUR-LINK`
+2. **Lock in your GitHub Handle & Backup Profile** *(Master Record):* `https://tally.so/r/REPLACE-WITH-YOUR-LINK`
+3. **Join Discord** for track channels, mentor office hours & `#merged-prs` updates: `https://discord.gg/REPLACE-WITH-YOUR-LINK`
+4. **Read [`CONTRIBUTING.md`](./CONTRIBUTING.md)** and pick your first `nwoc:L1` issue!
+
+---
+
+## Scoring & Rules
+
+| Label | Points | Scope |
+| :--- | :---: | :--- |
+| `nwoc:L1` | **5 pts** | Reproducible bug fix, unit tests, small UI/a11y fix, meaningful docs |
+| `nwoc:L2` | **12 pts** | Feature component, API endpoint, integration, CI workflow, refactor |
+| `nwoc:L3` | **25 pts** | End-to-end feature, architecture module, security fix, partner milestone |
+| `nwoc:bonus` | **3 pts** | Validated bug report / peer help (capped at 15 pts) |
+| `nwoc:spam` | **0 pts (Strike)** | AI-slop PRs, typo/formatting spam, copied PRs (2 strikes = disqualification) |
+
+- **Max active assigned issues:** **2** at a time (use `/claim` and `/unclaim` in issue comments).
+- **48-hour inactivity rule:** Unanswered claims without a Draft PR or update auto-release after 48 hours.
+- **Certificate & Badge Eligibility:** Minimum **1 merged `nwoc:L1+` PR** (or **10+ points**) and zero unresolved `nwoc:spam` strikes.
+
+---
+
+## Collectible Badges (Live GitHub README Embed!)
+
+Once your first PR merges, our automated workflow updates your badge JSON every 6 hours:
+
+```markdown
+![NWoC '27](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Nerds-Room/nwoc-2027/main/badges/YOUR-GITHUB-USERNAME.json)
+```
+
+| Badge | How to Unlock |
+| :--- | :--- |
+| **First PR** | First merged `nwoc:*` PR |
+| **Code Sprinter** | 3+ merged PRs in 15 days |
+| **Streak Keeper** | Merged PRs in **both** Week 1 (Jan 16–22) & Week 2 (Jan 23–30) |
+| **Deep Builder** | 1+ merged `nwoc:L3` PR |
+| **Champion / Achiever** | Top 3 / Top 15 on final leaderboard |
+
+---
+
+## Useful Links
+- [Live Leaderboard](./LEADERBOARD.md)
+- [All NWoC '27 Repositories](https://github.com/orgs/Nerds-Room/repositories?q=topic%3Anwoc-2027)
+- [Open `nwoc:L1` Issues](https://github.com/search?q=org%3ANerds-Room+is%3Aissue+is%3Aopen+label%3Anwoc%3AL1&type=issues)
+- [Ask a Question (Discussions)](https://github.com/Nerds-Room/nwoc-2027/discussions)
+- [Code of Conduct](https://github.com/Nerds-Room/.github/blob/main/CODE_OF_CONDUCT.md)
+
+*Built by [Nerds Room](https://www.nerdsroom.org) — IIT Delhi · DTU · NIT Jalandhar · Bennett University · Galgotias University · NSUT.*

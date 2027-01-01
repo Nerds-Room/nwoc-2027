@@ -1,0 +1,24 @@
+{
+  "program": "NWoC '27",
+  "org": "Nerds-Room",
+  "repoTopic": "nwoc-2027",
+  "externalRepos": [],
+  "startDate": "2027-01-16T00:00:00Z",
+  "week2StartDate": "2027-01-23T00:00:00Z",
+  "endDate": "2027-01-31T23:59:59Z",
+  "points": {
+    "nwoc:L1": 5,
+    "nwoc:L2": 12,
+    "nwoc:L3": 25,
+    "nwoc:bonus": 3
+  },
+  "bonusCap": 15,
+  "spamLabel": "nwoc:spam",
+  "maxStrikes": 2,
+  "excludedUsers": [
+    "dependabot[bot]",
+    "github-actions[bot]",
+    "nwoc-bot[bot]",
+    "coderabbitai[bot]"
+  ]
+}

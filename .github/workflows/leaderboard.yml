@@ -1,0 +1,34 @@
+name: NWoC '27 Leaderboard Sync
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update_leaderboard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Aggregate PR scores & generate badges
+        env:
+          # Add a fine-grained PAT or GitHub App token with public repo read access
+          # as repository secret NWOC_READ_TOKEN (falls back to GITHUB_TOKEN).
+          GH_TOKEN: ${{ secrets.NWOC_READ_TOKEN || github.token }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: node scripts/update-leaderboard.mjs
+
+      - name: Commit updated standings
+        run: |
+          git config user.name "nwoc-bot[bot]"
+          git config user.email "bot@nerdsroom.org"
+          git add LEADERBOARD.md data/leaderboard.json badges/
+          git diff --staged --quiet || (git commit -m "chore: update NWoC '27 leaderboard & badges" && git push)
