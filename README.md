@@ -6,11 +6,19 @@
 Real problem statements · Production pull requests · Verifiable badges · Direct internship pipelines
 
 [![Nerds Room](https://img.shields.io/badge/By-Nerds%20Room-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.nerdsroom.org)
-[![Sprint](https://img.shields.io/badge/Sprint-Jan%2016%20%E2%80%93%20Jan%2030%2C%202027-2563EB?style=for-the-badge)](https://github.com/Nerds-Room/nwoc-2027)
+[![Sprint](https://img.shields.io/badge/Sprint-Jan%2016%20-%20Jan%2030%2C%202027-2563EB?style=for-the-badge)](https://github.com/Nerds-Room/nwoc-2027)
 [![Leaderboard](https://img.shields.io/badge/Live-Leaderboard-16A34A?style=for-the-badge)](./LEADERBOARD.md)
-[![Discussions](https://img.shields.io/badge/Ask-Discussions-7C3AED?style=for-the-badge)](https://github.com/Nerds-Room/nwoc-2027/discussions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](./LICENSE)
 
 </div>
+
+---
+
+## About This Repository & Public Welfare Mission
+
+- **`nwoc-2027`** is the **central documentation, rules, project directory, and leaderboard hub** for Nerds Winter of Code 2027.
+- **Actual open-source tools and products** are built in **separate, dedicated repositories under [`Nerds-Room`](https://github.com/orgs/Nerds-Room/repositories?q=topic%3Anwoc-2027)** (see [`PROJECTS.md`](./PROJECTS.md)).
+- Every Nerds Room open-source tool is **MIT-licensed** and free for anyone - including **NGOs, student communities, colleges, and public-welfare initiatives** - to use, self-host, and adapt at zero cost.
 
 ---
 
@@ -31,7 +39,7 @@ Real problem statements · Production pull requests · Verifiable badges · Dire
 1. **Register on Luma** *(Event Page & Reminders):* `https://lu.ma/REPLACE-WITH-YOUR-LINK`
 2. **Lock in your GitHub Handle & Backup Profile** *(Master Record):* `https://tally.so/r/REPLACE-WITH-YOUR-LINK`
 3. **Join Discord** for track channels, mentor office hours & `#merged-prs` updates: `https://discord.gg/REPLACE-WITH-YOUR-LINK`
-4. **Read [`CONTRIBUTING.md`](./CONTRIBUTING.md)** and pick your first `nwoc:L1` issue!
+4. **Browse [`PROJECTS.md`](./PROJECTS.md)** and read [`CONTRIBUTING.md`](./CONTRIBUTING.md) to pick your first `nwoc:L1` issue!
 
 ---
 
@@ -69,8 +77,10 @@ Once your first PR merges, our automated workflow updates your badge JSON every 
 
 ---
 
-## Useful Links
-- **[Live Leaderboard](./LEADERBOARD.md)**
+## Documentation & Links
+- **[Project Directory (`PROJECTS.md`)](./PROJECTS.md)**
+- **[Contribution Guide (`CONTRIBUTING.md`)](./CONTRIBUTING.md)**
+- **[Live Leaderboard (`LEADERBOARD.md`)](./LEADERBOARD.md)**
 - **[All NWoC '27 Repositories](https://github.com/orgs/Nerds-Room/repositories?q=topic%3Anwoc-2027)**
 - **[Open `nwoc:L1` Issues](https://github.com/search?q=org%3ANerds-Room+is%3Aissue+is%3Aopen+label%3Anwoc%3AL1&type=issues)**
 - **[Ask a Question (Discussions)](https://github.com/Nerds-Room/nwoc-2027/discussions)**
@@ -79,5 +89,5 @@ Once your first PR merges, our automated workflow updates your badge JSON every 
 ---
 
 <div align="center">
-  <sub>Built by <a href="https://www.nerdsroom.org"><b>Nerds Room</b></a> · <a href="https://www.nerdsroom.org">www.nerdsroom.org</a></sub>
+  <sub>Built by <a href="https://www.nerdsroom.org"><b>Nerds Room</b></a> · <a href="https://www.nerdsroom.org">www.nerdsroom.org</a> · MIT Licensed</sub>
 </div>
