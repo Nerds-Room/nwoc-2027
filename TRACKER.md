@@ -20,6 +20,7 @@ _No open GitHub issues yet. Maintainers can create tasks using the `NWoC Task` i
 
 | Date (IST) | Who | Project | Type | What Changed | Commit |
 | :--- | :--- | :--- | :--- | :--- | :---: |
+| 01 Jan 2027, 02:11 pm IST | [@aditya-texting](https://github.com/aditya-texting) | [`nwoc-2027`](https://github.com/Nerds-Room/nwoc-2027) | **New Feature** | Add automated plain-English Activity & Task Tracker (TRACKER.md) | [`68d4a44`](https://github.com/Nerds-Room/nwoc-2027/commit/68d4a449fd57e7c82fbbb9fac2912200a7c4e09a) |
 | 01 Jan 2027, 02:04 pm IST | [@aditya-texting](https://github.com/aditya-texting) | [`your-companion-judge`](https://github.com/Nerds-Room/your-companion-judge) | **Docs Update** | Add 1-click Vercel and Netlify deploy badges | [`40fe770`](https://github.com/Nerds-Room/your-companion-judge/commit/40fe770bb8e620f1c45cf06b4bee0a3b12e00056) |
 | 01 Jan 2027, 02:04 pm IST | [@aditya-texting](https://github.com/aditya-texting) | [`.github`](https://github.com/Nerds-Room/.github) | **New Feature** | Add adaptive dark/light SVG hero banner to org profile | [`4d644f1`](https://github.com/Nerds-Room/.github/commit/4d644f1f782e84391585e6bc6dd00e5f4a0eb46d) |
 | 01 Jan 2027, 01:45 pm IST | [@aditya-texting](https://github.com/aditya-texting) | [`nwoc-2027`](https://github.com/Nerds-Room/nwoc-2027) | **SEO & Search** | Add llms.txt for GEO (Generative Engine Optimization) | [`0a49d2f`](https://github.com/Nerds-Room/nwoc-2027/commit/0a49d2f2c54b390fbfd4b3cf98852b36d9d01800) |
