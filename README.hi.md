@@ -9,7 +9,7 @@
 असली प्रॉब्लम स्टेटमेंट · प्रोडक्शन Pull Requests · वेरिफाइड GitHub बैज · पार्टनर इंटर्नशिप पाइपलाइन
 
 [![Nerds Room](https://img.shields.io/badge/By-Nerds%20Room-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.nerdsroom.org)
-[![Sprint](https://img.shields.io/badge/Sprint-Jan%2016%20-%20Jan%2030%2C%202027-2563EB?style=for-the-badge)](https://github.com/Nerds-Room/nwoc-2027)
+[![Sprint](https://img.shields.io/badge/Sprint-Jan%2016%20--%20Jan%2030%2C%202027-2563EB?style=for-the-badge)](https://github.com/Nerds-Room/nwoc-2027)
 [![Leaderboard](https://img.shields.io/badge/Live-Leaderboard-16A34A?style=for-the-badge)](./LEADERBOARD.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](./LICENSE)
 
