@@ -1,9 +1,9 @@
 <div align="center">
 
-# Nerds Winter of Code (NWoC '27)
+# Nerds Winter of Code 2027 (NWoC '27)
 
-**A high-signal 15-day open-source shipping sprint by [Nerds Room](https://www.nerdsroom.org).**  
-Real problem statements · Production pull requests · Verifiable badges · Direct internship pipelines
+**A high-signal 15-day open-source contribution program in India by [Nerds Room](https://www.nerdsroom.org).**  
+Real problem statements · Production pull requests · Verifiable GitHub badges · Direct internship pipelines
 
 [![Nerds Room](https://img.shields.io/badge/By-Nerds%20Room-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.nerdsroom.org)
 [![Sprint](https://img.shields.io/badge/Sprint-Jan%2016%20-%20Jan%2030%2C%202027-2563EB?style=for-the-badge)](https://github.com/Nerds-Room/nwoc-2027)
@@ -85,6 +85,19 @@ Once your first PR merges, our automated workflow updates your badge JSON every 
 - **[Open `nwoc:L1` Issues](https://github.com/search?q=org%3ANerds-Room+is%3Aissue+is%3Aopen+label%3Anwoc%3AL1&type=issues)**
 - **[Ask a Question (Discussions)](https://github.com/Nerds-Room/nwoc-2027/discussions)**
 - **[Code of Conduct](https://github.com/Nerds-Room/.github/blob/main/CODE_OF_CONDUCT.md)**
+
+---
+
+## Frequently Asked Questions (FAQ)
+
+### What is Nerds Winter of Code 2027 (NWoC '27)?
+**Nerds Winter of Code 2027 (NWoC '27)** is a 15-day open-source contribution program by **[Nerds Room](https://www.nerdsroom.org)** running from **January 16 to January 30, 2027** (registration opens **January 1, 2027**). Contributors solve real problem statements, ship production pull requests, earn verifiable GitHub badges, and unlock internship opportunities with partner startups.
+
+### Who can join Nerds Winter of Code 2027?
+Students, beginners, and experienced open-source developers across India and globally can participate for free. Issues are tagged from beginner-friendly (`nwoc:L1`) to advanced architecture (`nwoc:L3`).
+
+### How do I register for NWoC '27?
+Register via the official Luma event link and backup onboarding form above, then browse [`PROJECTS.md`](./PROJECTS.md) and claim your first `nwoc:L1` issue.
 
 ---
 
