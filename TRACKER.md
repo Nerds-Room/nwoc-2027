@@ -4,7 +4,7 @@
 
 **Plain-English log of who committed what, when it happened, and which tasks are open across `Nerds-Room`.**
 
-<sub>Auto-updated every 6 hours · Last refreshed: **02 Jan 2027, 12:58 am IST** · [Back to NWoC '27 Hub](./README.md)</sub>
+<sub>Auto-updated every 6 hours · Last refreshed: **02 Jan 2027, 10:27 am IST** · [Back to NWoC '27 Hub](./README.md)</sub>
 
 </div>
 
@@ -20,6 +20,7 @@ _No open GitHub issues yet. Maintainers can create tasks using the `NWoC Task` i
 
 | Date (IST) | Who | Project | Type | What Changed | Commit |
 | :--- | :--- | :--- | :--- | :--- | :---: |
+| 02 Jan 2027, 09:27 am IST | nwoc-bot[bot] | [`nwoc-2027`](https://github.com/Nerds-Room/nwoc-2027) | **Maintenance** | Update NWoC '27 leaderboard & badges | [`b1cf848`](https://github.com/Nerds-Room/nwoc-2027/commit/b1cf848baad9e30acc3d2e6969ffc57bd0baf809) |
 | 02 Jan 2027, 12:42 am IST | nwoc-bot[bot] | [`nwoc-2027`](https://github.com/Nerds-Room/nwoc-2027) | **Maintenance** | Update NWoC '27 leaderboard & badges | [`fc166c6`](https://github.com/Nerds-Room/nwoc-2027/commit/fc166c613ad1a7088dd2bc11e7d863cc10bf77e8) |
 | 01 Jan 2027, 11:34 pm IST | [@aditya-texting](https://github.com/aditya-texting) | [`indore-street-rush`](https://github.com/Nerds-Room/indore-street-rush) | **Update** | Upgrade Indore Street Rush with real GPS monuments, humanoids, 3-wheel autos, and mini-map | [`514c0a1`](https://github.com/Nerds-Room/indore-street-rush/commit/514c0a1042ff74457de738e30336d0bc24559c7d) |
 | 01 Jan 2027, 11:23 pm IST | [@aditya-texting](https://github.com/aditya-texting) | [`indore-street-rush`](https://github.com/Nerds-Room/indore-street-rush) | **New Feature** | Real Indore GPS map, humanoid rider & pedestrians, 3-wheel autos, separated controls & tilt steer | [`e659e1a`](https://github.com/Nerds-Room/indore-street-rush/commit/e659e1a05eab052353cf44088bb7232983f2b2ab) |
@@ -50,8 +51,7 @@ _No open GitHub issues yet. Maintainers can create tasks using the `NWoC Task` i
 | 01 Jan 2027, 01:42 pm IST | [@aditya-texting](https://github.com/aditya-texting) | [`your-companion-judge`](https://github.com/Nerds-Room/your-companion-judge) | **New Feature** | Add optional Cognee v2 cross-repo memory sidecar and UI | [`427807c`](https://github.com/Nerds-Room/your-companion-judge/commit/427807c8ce4f4530839eafe7ff5b9efb988cad11) |
 | 01 Jan 2027, 01:11 pm IST | [@aditya-texting](https://github.com/aditya-texting) | [`nwoc-2027`](https://github.com/Nerds-Room/nwoc-2027) | **Docs Update** | List Nerds-Room/your-companion-judge in PROJECTS.md | [`20586bd`](https://github.com/Nerds-Room/nwoc-2027/commit/20586bd87a0ea098e84683d976dc0570b54caa21) |
 | 01 Jan 2027, 01:11 pm IST | [@aditya-texting](https://github.com/aditya-texting) | [`your-companion-judge`](https://github.com/Nerds-Room/your-companion-judge) | **New Feature** | Initialize Your Companion Judge v1 (MIT, BYOK AI, GitHub forensics) | [`6dafff3`](https://github.com/Nerds-Room/your-companion-judge/commit/6dafff371978b679c873d7fd67b2a085f09c3514) |
-| 01 Jan 2027, 12:52 pm IST | [@aditya-texting](https://github.com/aditya-texting) | [`nwoc-2027`](https://github.com/Nerds-Room/nwoc-2027) | **Docs Update** | Add MIT license, PROJECTS.md directory, and docs-hub structure | [`1d2b583`](https://github.com/Nerds-Room/nwoc-2027/commit/1d2b583210cebe0447c23e2c37d40c55774261c8) |
 | 01 Jan 2027, 12:52 pm IST | [@aditya-texting](https://github.com/aditya-texting) | [`.github`](https://github.com/Nerds-Room/.github) | **Docs Update** | Add MIT license and public-welfare open-source mission | [`284025c`](https://github.com/Nerds-Room/.github/commit/284025cd9530f63f3c5e09b426f4525054fdf0dd) |
-| 01 Jan 2027, 12:48 pm IST | [@aditya-texting](https://github.com/aditya-texting) | [`nwoc-2027`](https://github.com/Nerds-Room/nwoc-2027) | **Design Polish** | Replace long dashes with short hyphens | [`281bf29`](https://github.com/Nerds-Room/nwoc-2027/commit/281bf2998432cb3f5bc1d9f5ccaebb5fa288aed7) |
 | 01 Jan 2027, 12:48 pm IST | [@aditya-texting](https://github.com/aditya-texting) | [`.github`](https://github.com/Nerds-Room/.github) | **Design Polish** | Replace long dashes with short hyphens | [`417a3a7`](https://github.com/Nerds-Room/.github/commit/417a3a7d486a6ba8aad143f6d98ef28de93a2c2d) |
 | 01 Jan 2027, 12:47 pm IST | [@aditya-texting](https://github.com/aditya-texting) | [`.github`](https://github.com/Nerds-Room/.github) | **Design Polish** | Beautify Nerds Room org profile, add website badges, remove chapters | [`ac6b63a`](https://github.com/Nerds-Room/.github/commit/ac6b63ae960e7d971695b3c5e95722eb17097fe4) |
+| 01 Jan 2027, 12:41 pm IST | [@aditya-texting](https://github.com/aditya-texting) | [`.github`](https://github.com/Nerds-Room/.github) | **New Feature** | Add Nerds Room org profile, PR/issue templates, and Code of Conduct | [`5fc3069`](https://github.com/Nerds-Room/.github/commit/5fc30699608191101a36c8cf84be4c5b8a3040bf) |
